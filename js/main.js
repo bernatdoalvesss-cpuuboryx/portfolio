@@ -36,7 +36,7 @@
     t.innerHTML=
       '<div class="tile-frame">'+
         '<img class="poster" alt="'+t.dataset.title+'" loading="lazy" src="'+poster+'" onerror="this.onerror=null;this.src=\''+posterFallback+'\'">'+
-        (hasVideo?'<video muted loop playsinline preload="none" poster="'+posterFallback+'"></video>':'')+
+        (hasVideo?'<video muted loop playsinline preload="none" poster="'+poster+'"></video>':'')+
       '</div>'+
       '<span class="tile-tag">'+t.dataset.tag+'</span>'+
       '<span class="play-dot" aria-hidden="true">'+(hasVideo?playIco:expandIco)+'</span>'+
